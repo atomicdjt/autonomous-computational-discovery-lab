@@ -8,4 +8,4 @@ The [copper example](../demonstrations/copper_eos/README.md) came from `uv run p
 
 Adaptive EOS was also run through the CLI. Four required EOS diagnostics passed on all three grids. Its held-out residual RMSE was 9.84285 × 10⁻⁶ eV. OpenMM minimization reached the declared RMS-force tolerance on the Reference platform for the alanine-dipeptide example.
 
-These are local software and model checks. No wet-lab experiment, independent physical benchmark qualification, or cross-platform bitwise replay is claimed by this summary. Hosted GitHub Actions results are recorded below after publication.
+These are local software and model checks. No wet-lab experiment, independent physical benchmark qualification, or cross-platform bitwise replay is claimed by this summary. The first published `main` commit passed the [GitHub Actions run](https://github.com/atomicdjt/autonomous-computational-discovery-lab/actions/runs/49010216625): both Ubuntu and Windows light-suite jobs passed. The manually dispatched Windows scientific-integration job was not run.
