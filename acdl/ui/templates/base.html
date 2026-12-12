@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="acdl-csrf" content="{{ csrf }}"><title>{% block title %}ACDL · Research workspace{% endblock %}</title>
+<link rel="icon" href="/static/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/static/workspace.css"><script src="/static/workspace.js" defer></script></head>
+<body><a class="skip" href="#main">Skip to workspace</a>
+<aside class="sidebar"><a class="brand" href="/"><span class="brand-mark">A</span><span>ACDL<small>Computational Discovery Lab</small></span></a>
+<div class="local-tag"><span class="status-dot"></span> Local scientific workspace</div>
+<nav aria-label="Workspace navigation">
+{% for key,path,label in [('overview','/','Research overview'),('new','/new','New campaign'),('research','/research','Questions & candidates'),('capabilities','/capabilities','Methods & availability'),('evidence','/evidence','Evidence & validation')] %}
+<a href="{{ path }}" {% if active == key %}aria-current="page"{% endif %}>{{ label }}</a>{% endfor %}</nav>
+<div class="sidebar-note"><strong>Evidence first.</strong><p>A successful calculation establishes execution. Each result keeps its method, diagnostic scope, and source provenance.</p><span class="tag">Wet-lab milestone · PENDING</span></div></aside>
+<div class="workspace"><header class="topbar"><span>RESEARCH WORKBENCH</span><div><span class="tag">2 CPU threads · 1 active job</span><a href="/new" class="button small">New campaign</a></div></header>
+<main id="main" tabindex="-1">{% block content %}{% endblock %}</main><footer>ACDL · bounded local computation · immutable evidence records <details><summary>Workspace location</summary><code>{{ workspace }}</code></details></footer></div>
+<div id="notification" role="status" aria-live="polite"></div></body></html>

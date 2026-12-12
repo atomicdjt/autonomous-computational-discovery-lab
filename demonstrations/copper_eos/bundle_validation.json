@@ -1,0 +1,17 @@
+{
+  "included_subset": [
+    "energy_volume.csv",
+    "eos.png",
+    "eos.svg",
+    "equilibrium.cif",
+    "request.json",
+    "result.json",
+    "software_environment.json"
+  ],
+  "note": "The full source bundle is retained as local verification output and is not included in this curated repository example.",
+  "prov_graph": "parseable and structurally consistent; no external authenticity attestation",
+  "schema_version": "acdl.curated-example-validation/1",
+  "source_bundle_file_count": 58,
+  "source_bundle_sha256": "209621d0736667ae8a03923504f9dff75942d8150093b9004d8e9dbef5a584a3",
+  "source_bundle_validation": "ACDL CLI verification passed; all 58 member SHA-256 hashes matched"
+}

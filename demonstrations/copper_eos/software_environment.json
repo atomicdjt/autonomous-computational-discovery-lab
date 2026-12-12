@@ -1,0 +1,16 @@
+{
+  "execution_timestamp_utc": "2026-12-12T18:22:38.134186+00:00",
+  "libraries": {
+    "ase": "3.29.0",
+    "numpy": "2.5.4",
+    "openmm": "8.6.1",
+    "pydantic": "2.14.1",
+    "pymatgen": "2026.9.24",
+    "rdkit": "2026.9.1",
+    "rich": "15.0.0",
+    "scipy": "1.18.1",
+    "typer": "0.27.3"
+  },
+  "os": "Windows 10 build 19045",
+  "python_version": "3.13.15"
+}

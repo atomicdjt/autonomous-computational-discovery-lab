@@ -1,0 +1,54 @@
+[build-system]
+requires = ["setuptools>=77.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "acdl"
+version = "0.2.0"
+description = "Local evidence-led scientific computing workspace"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+    { name = "David Turner" }
+]
+dependencies = [
+    "pydantic>=2.10.0",
+    "rich>=13.0.0",
+    "typer>=0.15.0",
+    "numpy>=2.0.0",
+    "scipy>=1.15.0",
+    "ase>=3.24.0",
+    "rdkit>=2024.3.0",
+    "openmm>=8.1.0",
+    "pymatgen>=2024.1.0",
+    "pytest>=8.0.0",
+    "fastapi>=0.143.0,<0.144",
+    "uvicorn>=0.54.0,<0.55",
+    "jinja2>=3.1.6,<3.2",
+    "httpx>=0.28.1,<0.29",
+    "psutil>=7.2.2,<8",
+    "matplotlib>=3.10.0,<4",
+    "prov>=3.2.2,<4",
+]
+
+[project.scripts]
+acdl = "acdl.cli:app"
+
+[project.optional-dependencies]
+dev = ["ruff==0.17.0"]
+
+[tool.setuptools.packages.find]
+include = ["acdl*"]
+
+[tool.setuptools.package-data]
+"acdl.ui" = ["templates/*.html", "static/*.css", "static/*.js", "static/*.svg"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_functions = ["test_*"]
+filterwarnings = [
+    "ignore::DeprecationWarning:ase.atoms"
+]
